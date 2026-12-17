@@ -1,0 +1,68 @@
+/* 문구는 전부 index.html 에 있어요. 이 파일은 모양만 담당해요. */
+:root{
+  --bg:#0f1220; --panel:#171b2e; --line:#262c47; --text:#e8ebf5; --muted:#9aa3c0;
+  --accent:#ffcf3f; --accent2:#5fd4ff; --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  line-height:1.7;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--accent2)}
+img{max-width:100%;display:block}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+/* 상단 메뉴 */
+.nav{position:sticky;top:0;z-index:10;background:rgba(15,18,32,.92);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.nav .wrap{display:flex;gap:6px 18px;flex-wrap:wrap;align-items:center;padding-top:10px;padding-bottom:10px}
+.nav .brand{font-weight:800;margin-right:auto}
+.nav a{color:var(--muted);text-decoration:none;font-size:14px}
+.nav a:hover{color:var(--text)}
+
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.25;margin:0 0 12px}
+h2{font-size:clamp(22px,4vw,28px);margin:0 0 24px}
+h2 .no{color:var(--accent);margin-right:8px}
+h3{font-size:19px;margin:0 0 6px}
+.lead{font-size:clamp(17px,2.6vw,20px);color:var(--muted);margin:0 0 20px}
+.role{display:inline-block;background:var(--accent);color:#1a1a1a;font-weight:800;border-radius:999px;padding:4px 14px;font-size:14px;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.chips li{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--muted)}
+
+/* 프로젝트 개요 */
+.overview{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
+.facts{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 16px}
+.facts dt{color:var(--muted)}
+.facts dd{margin:0}
+.shots{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
+.shots img{width:150px;border-radius:10px;border:1px solid var(--line);scroll-snap-align:start;flex:none}
+.note{font-size:13px;color:var(--muted)}
+
+/* 대표 작업 카드 */
+.cards{display:grid;gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.card .tag{font-size:13px;color:var(--accent2);margin-bottom:4px}
+.card .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.card .step{background:rgba(255,255,255,.03);border-radius:10px;padding:14px}
+.card .step b{display:block;font-size:13px;color:var(--accent);margin-bottom:4px}
+.card .step ul{margin:0;padding-left:18px}
+
+/* 일하는 방식 */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;counter-reset:f;margin:0 0 24px;padding:0;list-style:none}
+.flow li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;counter-increment:f}
+.flow li::before{content:counter(f);display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#1a1a1a;font-weight:800;margin-bottom:8px}
+.principles{padding-left:20px}
+
+.contact a{font-size:20px;font-weight:700}
+footer{padding:28px 0;color:var(--muted);font-size:13px}
+
+@media (max-width:760px){
+  section{padding:44px 0}
+  .overview{grid-template-columns:1fr}
+  .card .steps{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr 1fr}
+  .nav .brand{width:100%}
+}
+@media (max-width:420px){.flow{grid-template-columns:1fr}}
+
+.overview>div,.step{min-width:0}
