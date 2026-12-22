@@ -67,7 +67,7 @@ h2{display:flex;align-items:baseline;gap:12px;font-size:clamp(24px,4vw,30px);fon
 h2 .no{font-family:var(--mono);font-size:15px;font-weight:500;color:var(--signal)}
 h3{font-size:22px;font-weight:800;line-height:1.4;letter-spacing:-.01em;margin:0 0 6px}
 .sub{color:var(--muted);margin:-10px 0 24px;max-width:38em}
-.overview,.toc,.card,.flow{background:var(--sheet);border:1px solid var(--line);border-radius:6px;box-shadow:0 14px 28px -24px rgba(17,26,46,.5)}
+.overview,.toc,.card,.flow,.career{background:var(--sheet);border:1px solid var(--line);border-radius:6px;box-shadow:0 14px 28px -24px rgba(17,26,46,.5)}
 
 /* 프로젝트 개요 */
 .overview{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px;align-items:start;padding:28px}
@@ -139,6 +139,14 @@ h3{font-size:22px;font-weight:800;line-height:1.4;letter-spacing:-.01em;margin:0
 .principles li{padding:14px 0;border-top:1px solid var(--line);font-size:15.5px}
 .principles b{display:block;font-family:var(--display);font-size:16px;margin-bottom:2px}
 
+/* 이력 */
+.career{margin:0;padding:0;list-style:none}
+.career li{display:grid;grid-template-columns:11em minmax(0,1fr) minmax(0,1.4fr);gap:2px 16px;align-items:baseline;padding:12px 18px;border-top:1px solid var(--line)}
+.career li:first-child{border-top:0}
+.career time{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.career b{font-family:var(--display)}
+.career span{font-size:15px;color:var(--muted)}
+
 /* 연락처 */
 .contact p{margin:0}
 .contact a{font-family:var(--display);font-size:clamp(20px,4.4vw,32px);font-weight:800;text-decoration:none;background:linear-gradient(transparent 62%,var(--mark) 62%)}
@@ -170,6 +178,7 @@ footer{padding:24px 0 40px;color:var(--muted);font-size:13px;border-top:1px soli
   .flow li:nth-child(odd){border-left:0}
   .flow li:nth-child(n+3){border-top:1px solid var(--line)}
   .principles{grid-template-columns:1fr}
+  .career li{grid-template-columns:1fr}
 }
 @media (max-width:420px){
   .flow{grid-template-columns:1fr}
