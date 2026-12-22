@@ -4,7 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>김정민 · 게임 기획자 포트폴리오</title>
-<meta name="description" content="게임 기획자 김정민의 포트폴리오 — 벙커 딸깍 디펜스 라이브 기획·밸런스·데이터 작업">
+<meta name="description" content="게임 기획자 김정민의 포트폴리오. 벙커 딸깍 디펜스의 기초 설계부터 라이브 운영까지 담았습니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@700;800;900&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -28,19 +31,28 @@
 
 <main>
 <!-- ===== 1. 소개 ===== -->
-<section id="about"><div class="wrap">
-  <span class="role">게임 기획자</span>
-  <h1>김정민</h1>
+<section id="about" class="hero"><div class="wrap">
+  <p class="who">김정민 <span>게임 기획자</span></p>
+  <!-- ✏️ 수정: 첫 문장. <mark> 로 감싼 부분에 형광펜이 그어져요. -->
+  <h1>게임의 <mark>토대부터</mark> 설계하고, 라이브까지 운영했습니다.</h1>
   <!-- ✏️ 수정: 소개 한 줄. 아래 문장은 초안이에요. 원하는 문장으로 바꾸세요. -->
-  <p class="lead">지표로 문제를 좁히고, 값을 정해 데이터 테이블에 직접 반영하는 라이브 게임 기획자입니다.</p>
+  <p class="lead">벙커 딸깍 디펜스의 컨셉과 코어 규칙부터 재화와 성장, 모드까지 기획했고, 출시 뒤에는 지표를 보며 매주 값을 고쳤습니다.</p>
+  <!-- ✏️ 수정: 연표. 한 칸 = <li> 한 줄이에요. class="on" 을 붙인 칸의 점이 빨갛게 칠해져요. -->
+  <ol class="timeline">
+    <li><time>2026.04</time><b>컨셉 · MVP 설계</b><span>컨셉, 코어 규칙, 재화·보상·가챠 시트</span></li>
+    <li><time>2026.05 – 07</time><b>정식 출시 스펙</b><span>성장 구조, 궁극기, BM, 딸깍금지구역</span></li>
+    <li class="on"><time>2026.08</time><b>글로벌 출시</b><span>AOS · iOS</span></li>
+    <li><time>2026.08 – 12</time><b>라이브 운영</b><span>거의 매주 업데이트</span></li>
+  </ol>
   <!-- ✏️ 수정: 요약 숫자. <b> 안이 큰 글자, <span> 안이 설명이에요. -->
   <ul class="stats">
-    <li><b>1년</b><span>라이브 서비스 기획</span></li>
-    <li><b>매주</b><span>업데이트 주기</span></li>
-    <li><b>5개</b><span>게임 모드</span></li>
-    <li><b>10회+</b><span>지표·분석 보고 (최근 3개월)</span></li>
+    <li><b>1명</b><span>기획 담당 (팀 3~5명)</span></li>
+    <li><b>4개월</b><span>컨셉에서 글로벌 출시까지</span></li>
+    <li><b>63건</b><span>개발까지 완료된 기획 문서 (기획 DB 148건 중)</span></li>
+    <li><b>매주</b><span>라이브 업데이트 주기</span></li>
   </ul>
   <ul class="chips">
+    <li>컨셉·시스템 설계</li>
     <li>라이브 서비스 기획</li>
     <li>밸런스·경제 설계</li>
     <li>데이터 분석 기반 의사결정</li>
@@ -55,12 +67,13 @@
   <div class="overview">
     <div>
       <h3>벙커 딸깍 디펜스: 랜덤TD</h3>
-      <p>세로 화면 모바일 랜덤 디펜스 게임입니다. 한 번의 '딸깍'으로 기술을 뽑고 합쳐 유닛을 출격시키고, 몰려오는 웨이브를 버팁니다. 본편 스테이지, 협동, 물량던전, 딸깍금지구역, 속성 대항전의 다섯 모드가 재화를 주고받으며 돌아가는 라이브 서비스 게임입니다.</p>
+      <p>컨셉부터 제가 기획한 세로 화면 모바일 랜덤 디펜스 게임입니다. 한 번의 '딸깍'으로 기술을 뽑고 합쳐 유닛을 출격시키고, 몰려오는 웨이브를 버팁니다. 본편 스테이지, 협동, 물량던전, 딸깍금지구역, 속성 대항전의 다섯 모드가 재화를 주고받으며 돌아가는 라이브 서비스 게임입니다.</p>
       <dl class="facts">
-        <dt>역할</dt><dd>게임 기획자</dd>
+        <dt>역할</dt><dd>게임 기획자 (팀의 기획 담당 1명)</dd>
         <dt>기간</dt><dd>2025년 12월 ~ 2026년 12월</dd>
-        <dt>담당</dt><dd>성장 시스템 설계, 스테이지·모드 밸런스, 라이브 이벤트 운영, 지표 분석, 데이터 테이블 작성과 반영</dd>
-        <dt>규모</dt><dd>게임 모드 5개 · 데이터 테이블 194개 · 거의 매주 업데이트</dd>
+        <dt>단계</dt><dd>2026.04 컨셉 · MVP → 2026.08 글로벌 출시 → 라이브 운영</dd>
+        <dt>담당</dt><dd>컨셉·코어 시스템 설계, 성장·재화·BM 구조, 스테이지·모드 밸런스, 라이브 이벤트 운영, 지표 분석, 데이터 테이블 작성과 반영</dd>
+        <dt>규모</dt><dd>게임 모드 5개 · 기획 DB 148건 · 데이터 테이블 194개 · 5개 언어</dd>
         <dt>스토어</dt><dd><a href="https://play.google.com/store/apps/details?id=com.TeamSparta.brd" target="_blank" rel="noopener">Google Play</a></dd>
       </dl>
     </div>
@@ -83,17 +96,65 @@
   <h2><span class="no">02</span>대표 작업</h2>
   <p class="basis">카드의 숫자는 작업 대상과 산출물의 규모이며, 기획 문서와 데이터 테이블에서 확인한 값입니다.</p>
   <ol class="toc">
-    <li><a href="#work-1">본편 스테이지 2~3 리밸런스</a><span>밸런스 · 데이터 분석</span></li>
-    <li><a href="#work-2">칩 시스템 설계</a><span>시스템 설계 · 성장 · 경제</span></li>
-    <li><a href="#work-3">협동 모드 봇 규칙 정비</a><span>모드 설계 · 시뮬레이션</span></li>
-    <li><a href="#work-4">라이브 이벤트 운영</a><span>라이브 운영 · 이벤트 경제</span></li>
-    <li><a href="#work-5">딸깍금지구역(방주) 몬스터 풀 · 스테이지 체력 조정</a><span>메타 대응 · 콘텐츠 밸런스</span></li>
+    <li><a href="#work-1">게임 기초 설계: 컨셉에서 글로벌 출시까지</a><span>컨셉 · 코어 시스템 · 경제</span></li>
+    <li><a href="#work-2">본편 스테이지 2~3 리밸런스</a><span>밸런스 · 데이터 분석</span></li>
+    <li><a href="#work-3">칩 시스템 설계</a><span>시스템 설계 · 성장 · 경제</span></li>
+    <li><a href="#work-4">협동 모드 봇 규칙 정비</a><span>모드 설계 · 시뮬레이션</span></li>
+    <li><a href="#work-5">라이브 이벤트 운영</a><span>라이브 운영 · 이벤트 경제</span></li>
+    <li><a href="#work-6">딸깍금지구역(방주) 몬스터 풀 · 스테이지 체력 조정</a><span>메타 대응 · 콘텐츠 밸런스</span></li>
   </ol>
   <div class="cards">
 
     <!-- 작업 1 -->
     <article class="card" id="work-1">
-      <div class="tag">밸런스 · 데이터 분석</div>
+      <div class="cardhead"><span class="docno">No. 01</span><span class="tag">컨셉 · 코어 시스템 · 경제</span></div>
+      <h3>게임 기초 설계: 컨셉에서 글로벌 출시까지</h3>
+      <p class="summary">컨셉과 코어 규칙부터 재화·성장·BM까지 기획해, MVP를 거쳐 4개월 만에 글로벌 출시했습니다.</p>
+      <ul class="scope">
+        <li>2026.04 컨셉 → 2026.08 글로벌 출시</li>
+        <li>기획 담당 <b>1명</b> (팀 3~5명)</li>
+        <li>MVP 기획 과업 <b>29건</b></li>
+        <li>기술 <b>18종</b> · 스테이지당 <b>80</b>웨이브</li>
+        <li>AOS · iOS · 5개 언어</li>
+      </ul>
+      <div class="steps">
+        <div class="step"><b>문제</b>
+          <ul>
+            <li>기획 담당이 한 명인 3인 팀에서, 컨셉부터 출시할 수 있는 게임 한 벌을 설계해야 했습니다.</li>
+            <li>MVP로 먼저 검증하고, 지표를 본 뒤 정식 출시 스펙으로 넓히는 일정이었습니다.</li>
+          </ul></div>
+        <div class="step"><b>결정 사항</b>
+          <ul>
+            <li>코어 루프를 정했습니다. 기술을 뽑고 합치면 유닛이 전장에 합류해 스킬을 자동으로 씁니다.</li>
+            <li>한 판의 길이와 긴장을 정했습니다. 스테이지당 80웨이브(2배속 약 15분)에, 스스로 불러 잡는 현상금 몬스터로 위험과 보상을 고르게 했습니다.</li>
+            <li>MVP에 필요한 시스템 한 벌을 기획하고 시트를 직접 작성했습니다. 기술과 유닛, 웨이브 규칙과 몬스터, 재화·유저 레벨, 보상과 해금, 가챠, 일일 미션, 튜토리얼입니다.</li>
+            <li>정식 출시 스펙으로 벙커 강화, 궁극기, 유닛 성장 구조, 기술 연구, 재화 가치 기준과 BM, 첫 경험(FTUE), 딸깍금지구역을 더했습니다.</li>
+            <li>출시 전 전투 밸런스 기준을 세웠습니다. 기술 강화 합에 비례해 유닛 피해가 커지는 구조를 두고, 몬테카를로 시뮬레이션 10,000회로 일차별 성장 중앙값을 구했습니다.</li>
+          </ul></div>
+        <div class="step"><b>결과</b>
+          <ul>
+            <li>MVP 단계의 기획 과업 29건을 모두 맡았습니다.</li>
+            <li>2026년 8월 AOS·iOS로 글로벌 출시했습니다.</li>
+            <li>출시 뒤 물량던전, 협동, 속성 대항전을 더해 모드가 다섯 개가 됐고, 아래 작업들이 이 설계 위에서 이어졌습니다.</li>
+          </ul></div>
+      </div>
+      <figure class="fig">
+        <figcaption>코어 루프</figcaption>
+        <div class="loop">
+          <div><b>기술 뽑기 · 합성</b><span>속성 3 × 단계 6 = 18종</span></div>
+          <i>→</i>
+          <div><b>유닛 출격</b><span>스킬 자동 시전</span></div>
+          <i>→</i>
+          <div><b>80웨이브 방어</b><span>현상금으로 위험·보상 선택</span></div>
+          <i>→</i>
+          <div><b>보상과 성장</b><span>기술 강화가 유닛 피해를 키움</span></div>
+        </div>
+      </figure>
+    </article>
+
+    <!-- 작업 2 -->
+    <article class="card" id="work-2">
+      <div class="cardhead"><span class="docno">No. 02</span><span class="tag">밸런스 · 데이터 분석</span></div>
       <h3>본편 스테이지 2~3 리밸런스</h3>
       <p class="summary">유저가 오래 머무는 원인을 로그로 특정 웨이브까지 좁히고, 체력 곡선을 다시 배치했습니다.</p>
       <ul class="scope">
@@ -123,9 +184,9 @@
       </div>
     </article>
 
-    <!-- 작업 2 -->
-    <article class="card" id="work-2">
-      <div class="tag">시스템 설계 · 성장 · 경제</div>
+    <!-- 작업 3 -->
+    <article class="card" id="work-3">
+      <div class="cardhead"><span class="docno">No. 03</span><span class="tag">시스템 설계 · 성장 · 경제</span></div>
       <h3>칩 시스템 설계</h3>
       <p class="summary">장착형 옵션 아이템 '칩'의 획득·관리·효과·변경을 한 체계로 묶어 라이브에 반영했습니다.</p>
       <ul class="scope">
@@ -154,7 +215,7 @@
           </ul></div>
       </div>
       <figure class="fig">
-        <figcaption>효과 설계 범위 — 적용 대상 × 역할 (○ = 효과 있음)</figcaption>
+        <figcaption>적용 대상 × 역할로 본 효과 설계 범위 (○ = 효과 있음)</figcaption>
         <div class="tablewrap"><table>
           <thead><tr><th></th><th>공격</th><th>제압</th><th>방어</th><th>보조</th><th>경제</th><th>변화</th></tr></thead>
           <tbody>
@@ -167,9 +228,9 @@
       </figure>
     </article>
 
-    <!-- 작업 3 -->
-    <article class="card" id="work-3">
-      <div class="tag">모드 설계 · 시뮬레이션</div>
+    <!-- 작업 4 -->
+    <article class="card" id="work-4">
+      <div class="cardhead"><span class="docno">No. 04</span><span class="tag">모드 설계 · 시뮬레이션</span></div>
       <h3>협동 모드 봇 규칙 정비</h3>
       <p class="summary">봇 등급마다 목표 웨이브를 정하고, 시뮬레이션 실측으로 맞추는 검증 흐름을 만들었습니다.</p>
       <ul class="scope">
@@ -198,9 +259,9 @@
       </div>
     </article>
 
-    <!-- 작업 4 -->
-    <article class="card" id="work-4">
-      <div class="tag">라이브 운영 · 이벤트 경제</div>
+    <!-- 작업 5 -->
+    <article class="card" id="work-5">
+      <div class="cardhead"><span class="docno">No. 05</span><span class="tag">라이브 운영 · 이벤트 경제</span></div>
       <h3>라이브 이벤트 운영</h3>
       <p class="summary">시즌 이벤트를 같은 틀에 값만 바꿔 여는 방식으로 운영하고, 보상 가치를 기존 재화 경제에 맞췄습니다.</p>
       <ul class="scope">
@@ -229,7 +290,7 @@
           </ul></div>
       </div>
       <figure class="fig">
-        <figcaption>6주 순환 운영표 — 회차마다 바꾸는 값은 시즌 번호·시작·종료·타깃 그룹 4개</figcaption>
+        <figcaption>6주 순환 운영표 (회차마다 바꾸는 값은 시즌 번호·시작·종료·타깃 그룹 4개)</figcaption>
         <div class="tablewrap"><table>
           <thead><tr><th>주차</th><th>히든 코드 타깃</th><th>주간 이벤트</th></tr></thead>
           <tbody>
@@ -240,9 +301,9 @@
       </figure>
     </article>
 
-    <!-- 작업 5 -->
-    <article class="card" id="work-5">
-      <div class="tag">메타 대응 · 콘텐츠 밸런스</div>
+    <!-- 작업 6 -->
+    <article class="card" id="work-6">
+      <div class="cardhead"><span class="docno">No. 06</span><span class="tag">메타 대응 · 콘텐츠 밸런스</span></div>
       <h3>딸깍금지구역(방주) 몬스터 풀 · 스테이지 체력 조정</h3>
       <p class="summary">특정 조합이 굳은 시즌 모드에 몬스터 쪽으로 대응하면서, 적 편성을 스테이지별 프리셋 379행에서 역할표와 틀표의 조합으로 바꿨습니다.</p>
       <ul class="scope">
@@ -271,7 +332,7 @@
           </ul></div>
       </div>
       <figure class="fig">
-        <figcaption>적 편성 구조 — 역할표 × 틀표</figcaption>
+        <figcaption>역할표 × 틀표로 만드는 적 편성 구조</figcaption>
         <div class="combo">
           <div><b>적 역할표 39행</b><span>기본 18 · 지원 14 (돌진 2 · 은신 4 · 보호막 8) · 위협 7 (자폭 5 · 분열 2)</span></div>
           <i>×</i>
@@ -287,20 +348,20 @@
 
 <!-- ===== 4. 일하는 방식 ===== -->
 <section id="how"><div class="wrap">
-  <h2><span class="no">03</span>일하는 방식 — AI 에이전트와 협업한 기획·데이터 작업</h2>
-  <p>기획 판단은 제가 하고, 조회·계산·테이블 반영·문서화는 AI 코딩 에이전트와 나누어 수행했습니다. 한 건의 작업은 보통 다음 순서로 진행됩니다.</p>
+  <h2><span class="no">03</span>일하는 방식</h2>
+  <p class="sub">AI 코딩 에이전트와 협업해 기획·데이터 작업을 했습니다. 기획 판단은 제가 하고, 조회·계산·테이블 반영·문서화는 에이전트와 나누어 수행했습니다. 한 건의 작업은 보통 다음 순서로 진행됩니다.</p>
   <p class="tools">사용 도구: BigQuery(SQL) · 구글 시트 · Claude Code</p>
   <ol class="flow">
-    <li><b>질문 정의</b><br>무엇을 알아야 결정할 수 있는지, 지표의 정의부터 정합니다.</li>
-    <li><b>조회·계산</b><br>에이전트와 함께 쿼리와 계산 스크립트를 만들고, 결과를 교차 검증합니다.</li>
-    <li><b>값 결정</b><br>근거를 보고 제가 값을 정합니다. 정하지 않은 값을 에이전트가 임의로 채우지 않도록 합니다.</li>
-    <li><b>반영·기록</b><br>데이터 테이블에 반영해 커밋하고, 결정 이유를 기획서와 리포트로 남깁니다.</li>
+    <li><b>질문 정의</b>무엇을 알아야 결정할 수 있는지, 지표의 정의부터 정합니다.</li>
+    <li><b>조회·계산</b>에이전트와 함께 쿼리와 계산 스크립트를 만들고, 결과를 교차 검증합니다.</li>
+    <li><b>값 결정</b>근거를 보고 제가 값을 정합니다. 정하지 않은 값을 에이전트가 임의로 채우지 않도록 합니다.</li>
+    <li><b>반영·기록</b>데이터 테이블에 반영해 커밋하고, 결정 이유를 기획서와 리포트로 남깁니다.</li>
   </ol>
   <ul class="principles">
-    <li><b>문서가 단일 출처</b> — 기획서·분석 리포트를 저장소에 함께 두어 개발·QA·에이전트가 같은 문서를 읽도록 했습니다.</li>
-    <li><b>반복 작업은 절차로</b> — 차팅, 주간 시즌 운영, 지표 점검 같은 반복 업무를 에이전트가 따라 할 수 있는 절차서로 만들었습니다(절차 문서 7개).</li>
-    <li><b>시뮬레이션으로 검증</b> — 밸런스 값은 계산 모델이나 헤드리스 시뮬레이션으로 먼저 확인했습니다.</li>
-    <li><b>인수인계</b> — 퇴사 전에 기획 원칙, 지난 결정의 이유, 업무 절차를 문서로 정리해 인계했습니다.</li>
+    <li><b>문서가 단일 출처</b>기획서·분석 리포트를 저장소에 함께 두어 개발·QA·에이전트가 같은 문서를 읽도록 했습니다.</li>
+    <li><b>반복 작업은 절차로</b>차팅, 주간 시즌 운영, 지표 점검 같은 반복 업무를 에이전트가 따라 할 수 있는 절차서로 만들었습니다(절차 문서 7개).</li>
+    <li><b>시뮬레이션으로 검증</b>밸런스 값은 계산 모델이나 헤드리스 시뮬레이션으로 먼저 확인했습니다.</li>
+    <li><b>인수인계</b>퇴사 전에 기획 원칙, 지난 결정의 이유, 업무 절차를 문서로 정리해 인계했습니다.</li>
   </ul>
 </div></section>
 
