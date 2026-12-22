@@ -31,8 +31,15 @@
 <section id="about"><div class="wrap">
   <span class="role">게임 기획자</span>
   <h1>김정민</h1>
-  <!-- ✏️ 수정: 소개 한 줄. 아래 {소개 한 줄} 을 원하는 문장으로 바꾸세요. -->
-  <p class="lead">{소개 한 줄}</p>
+  <!-- ✏️ 수정: 소개 한 줄. 아래 문장은 초안이에요. 원하는 문장으로 바꾸세요. -->
+  <p class="lead">지표로 문제를 좁히고, 값을 정해 데이터 테이블에 직접 반영하는 라이브 게임 기획자입니다.</p>
+  <!-- ✏️ 수정: 요약 숫자. <b> 안이 큰 글자, <span> 안이 설명이에요. -->
+  <ul class="stats">
+    <li><b>1년</b><span>라이브 서비스 기획</span></li>
+    <li><b>매주</b><span>업데이트 주기</span></li>
+    <li><b>5개</b><span>게임 모드</span></li>
+    <li><b>10회+</b><span>지표·분석 보고 (최근 3개월)</span></li>
+  </ul>
   <ul class="chips">
     <li>라이브 서비스 기획</li>
     <li>밸런스·경제 설계</li>
@@ -48,11 +55,12 @@
   <div class="overview">
     <div>
       <h3>벙커 딸깍 디펜스: 랜덤TD</h3>
-      <p>세로 화면 모바일 랜덤 디펜스 게임입니다. 한 번의 '딸깍'으로 기술을 뽑고 합쳐 유닛을 출격시키고, 몰려오는 웨이브를 버팁니다. 본편 스테이지, 협동, 물량던전, 딸깍금지구역 등 여러 모드가 재화를 주고받으며 돌아가는 라이브 서비스 게임입니다.</p>
+      <p>세로 화면 모바일 랜덤 디펜스 게임입니다. 한 번의 '딸깍'으로 기술을 뽑고 합쳐 유닛을 출격시키고, 몰려오는 웨이브를 버팁니다. 본편 스테이지, 협동, 물량던전, 딸깍금지구역, 속성 대항전의 다섯 모드가 재화를 주고받으며 돌아가는 라이브 서비스 게임입니다.</p>
       <dl class="facts">
         <dt>역할</dt><dd>게임 기획자</dd>
         <dt>기간</dt><dd>2025년 12월 ~ 2026년 12월</dd>
-        <dt>담당</dt><dd>성장 시스템 설계, 스테이지·모드 밸런스, 라이브 이벤트 운영, 데이터 테이블 작성과 반영</dd>
+        <dt>담당</dt><dd>성장 시스템 설계, 스테이지·모드 밸런스, 라이브 이벤트 운영, 지표 분석, 데이터 테이블 작성과 반영</dd>
+        <dt>규모</dt><dd>게임 모드 5개 · 데이터 테이블 194개 · 거의 매주 업데이트</dd>
         <dt>스토어</dt><dd><a href="https://play.google.com/store/apps/details?id=com.TeamSparta.brd" target="_blank" rel="noopener">Google Play</a></dd>
       </dl>
     </div>
@@ -73,12 +81,26 @@
 <!-- ✏️ 수정: 카드 하나 = <article class="card"> ... </article> 한 덩어리. 순서를 바꾸려면 덩어리째 옮기세요. -->
 <section id="works"><div class="wrap">
   <h2><span class="no">02</span>대표 작업</h2>
+  <p class="basis">카드의 숫자는 작업 대상과 산출물의 규모이며, 기획 문서와 데이터 테이블에서 확인한 값입니다.</p>
+  <ol class="toc">
+    <li><a href="#work-1">본편 스테이지 2~3 리밸런스</a><span>밸런스 · 데이터 분석</span></li>
+    <li><a href="#work-2">칩 시스템 설계</a><span>시스템 설계 · 성장 · 경제</span></li>
+    <li><a href="#work-3">협동 모드 봇 규칙 정비</a><span>모드 설계 · 시뮬레이션</span></li>
+    <li><a href="#work-4">라이브 이벤트 운영</a><span>라이브 운영 · 이벤트 경제</span></li>
+    <li><a href="#work-5">딸깍금지구역(방주) 몬스터 풀 · 스테이지 체력 조정</a><span>메타 대응 · 콘텐츠 밸런스</span></li>
+  </ol>
   <div class="cards">
 
     <!-- 작업 1 -->
-    <article class="card">
+    <article class="card" id="work-1">
       <div class="tag">밸런스 · 데이터 분석</div>
       <h3>본편 스테이지 2~3 리밸런스</h3>
+      <p class="summary">유저가 오래 머무는 원인을 로그로 특정 웨이브까지 좁히고, 체력 곡선을 다시 배치했습니다.</p>
+      <ul class="scope">
+        <li>2026년 10월 반영</li>
+        <li>체력 앵커 <b>16개</b> (2스테이지 7 · 3스테이지 9)</li>
+        <li>분석 SQL <b>3개</b> · 스크립트 <b>6개</b> · 리포트 <b>1건</b></li>
+      </ul>
       <div class="steps">
         <div class="step"><b>문제</b>
           <ul>
@@ -90,7 +112,7 @@
             <li>‘최고 도달 스테이지’, ‘막힌 인원’, ‘웨이브 통과율’의 정의를 먼저 정하고 로그로 검증했습니다.</li>
             <li>다음 스테이지 해금을 막는 구간과 해금 뒤 구간을 나누어, 해금을 막는 구간만 조정 대상으로 삼았습니다.</li>
             <li>웨이브 하나짜리 벽과 연속 웨이브에서 누적되는 손실을 구분했습니다.</li>
-            <li>스테이지 전체 체력 예산을 세운 뒤 웨이브별 체력을 보간해 다시 배치했습니다.</li>
+            <li>보스 웨이브마다 체력 예산(앵커)을 정한 뒤, 그 사이 웨이브의 체력을 보간해 다시 배치했습니다.</li>
           </ul></div>
         <div class="step"><b>결과</b>
           <ul>
@@ -102,9 +124,16 @@
     </article>
 
     <!-- 작업 2 -->
-    <article class="card">
+    <article class="card" id="work-2">
       <div class="tag">시스템 설계 · 성장 · 경제</div>
       <h3>칩 시스템 설계</h3>
+      <p class="summary">장착형 옵션 아이템 '칩'의 획득·관리·효과·변경을 한 체계로 묶어 라이브에 반영했습니다.</p>
+      <ul class="scope">
+        <li>슬롯 타입 <b>6종</b> × 6칸</li>
+        <li>등급 <b>7종</b></li>
+        <li>효과 종류 <b>59개</b> · 효과표 <b>1,296행</b></li>
+        <li>기획 문서 <b>13개</b> · UI 플로우 <b>18장</b></li>
+      </ul>
       <div class="steps">
         <div class="step"><b>문제</b>
           <ul>
@@ -113,7 +142,7 @@
           </ul></div>
         <div class="step"><b>결정 사항</b>
           <ul>
-            <li>획득 경로를 정했습니다. 상점의 일반·고급 뽑기 두 트랙, 등급 하한 보장, 하루 한 번 광고 뽑기에 더해, 간접 지급은 랜덤 칩 상자로 통일했습니다.</li>
+            <li>획득 경로를 정했습니다. 상점의 일반·고급 뽑기 두 트랙, 등급 하한 보장, 트랙마다 하루 한 번 광고 뽑기에 더해, 간접 지급은 랜덤 칩 상자로 통일했습니다.</li>
             <li>효과표의 구조를 슬롯 타입 × 등급 × 효과 성격(조건형·누적형 등)으로 정하고, 등급별 수치와 획득 가중치를 설계했습니다.</li>
             <li>관리·합성, 효과 변경(재설정권), 해금, 튜토리얼, 확률 표시 화면 기획서를 작성했습니다.</li>
             <li>본편 런 보상, 이벤트 교환상점, 패키지에 칩 공급처를 배치했습니다.</li>
@@ -124,16 +153,34 @@
             <li>라이브에 반영한 뒤에도 패키지 노출 조건 같은 세부값을 운영하며 조정했습니다.</li>
           </ul></div>
       </div>
+      <figure class="fig">
+        <figcaption>효과 설계 범위 — 적용 대상 × 역할 (○ = 효과 있음)</figcaption>
+        <div class="tablewrap"><table>
+          <thead><tr><th></th><th>공격</th><th>제압</th><th>방어</th><th>보조</th><th>경제</th><th>변화</th></tr></thead>
+          <tbody>
+            <tr><th>기술</th><td>○</td><td>○</td><td>–</td><td>○</td><td>○</td><td>○</td></tr>
+            <tr><th>유닛</th><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td></tr>
+            <tr><th>벙커</th><td>–</td><td>–</td><td>○</td><td>–</td><td>–</td><td>○</td></tr>
+            <tr><th>공통</th><td>○</td><td>–</td><td>–</td><td>–</td><td>–</td><td>○</td></tr>
+          </tbody>
+        </table></div>
+      </figure>
     </article>
 
     <!-- 작업 3 -->
-    <article class="card">
+    <article class="card" id="work-3">
       <div class="tag">모드 설계 · 시뮬레이션</div>
       <h3>협동 모드 봇 규칙 정비</h3>
+      <p class="summary">봇 등급마다 목표 웨이브를 정하고, 시뮬레이션 실측으로 맞추는 검증 흐름을 만들었습니다.</p>
+      <ul class="scope">
+        <li>봇 <b>32종</b> · 실력 구간 <b>4단계</b></li>
+        <li>봇 규칙표 <b>583행</b></li>
+        <li>듀오 시뮬레이션 판당 약 <b>1분</b></li>
+      </ul>
       <div class="steps">
         <div class="step"><b>문제</b>
           <ul>
-            <li>협동 모드의 봇 파트너가 난이도마다 기대한 만큼 버티지 못했습니다.</li>
+            <li>협동 모드의 봇 파트너가 난이도마다 의도한 웨이브와 다르게 버텼습니다. 일부는 보스 웨이브에서 일찍 쓰러지고, 일부는 너무 오래 버텼습니다.</li>
             <li>행동도 단조로워 사람과 함께하는 느낌이 약했습니다.</li>
           </ul></div>
         <div class="step"><b>결정 사항</b>
@@ -152,9 +199,16 @@
     </article>
 
     <!-- 작업 4 -->
-    <article class="card">
+    <article class="card" id="work-4">
       <div class="tag">라이브 운영 · 이벤트 경제</div>
       <h3>라이브 이벤트 운영</h3>
+      <p class="summary">시즌 이벤트를 같은 틀에 값만 바꿔 여는 방식으로 운영하고, 보상 가치를 기존 재화 경제에 맞췄습니다.</p>
+      <ul class="scope">
+        <li>럭키 룰렛 <b>4시즌</b></li>
+        <li>할로윈 이벤트 <b>2주</b></li>
+        <li>히든 코드 <b>6회차</b> 사전 등록</li>
+        <li>주간 이벤트 <b>2종</b> 교대 운영</li>
+      </ul>
       <div class="steps">
         <div class="step"><b>문제</b>
           <ul>
@@ -174,12 +228,28 @@
             <li>보상 상자 획득 경로와 가격 사다리를 기존 이벤트와 맞춰 재화 가치를 일관되게 유지했습니다.</li>
           </ul></div>
       </div>
+      <figure class="fig">
+        <figcaption>6주 순환 운영표 — 회차마다 바꾸는 값은 시즌 번호·시작·종료·타깃 그룹 4개</figcaption>
+        <div class="tablewrap"><table>
+          <thead><tr><th>주차</th><th>히든 코드 타깃</th><th>주간 이벤트</th></tr></thead>
+          <tbody>
+            <tr><th>1 · 3 · 5주</th><td>그룹 1 · 3 · 5</td><td>화물선</td></tr>
+            <tr><th>2 · 4 · 6주</th><td>그룹 2 · 4 · 6</td><td>미니고치 · 럭키 룰렛</td></tr>
+          </tbody>
+        </table></div>
+      </figure>
     </article>
 
     <!-- 작업 5 -->
-    <article class="card">
+    <article class="card" id="work-5">
       <div class="tag">메타 대응 · 콘텐츠 밸런스</div>
       <h3>딸깍금지구역(방주) 몬스터 풀 · 스테이지 체력 조정</h3>
+      <p class="summary">특정 조합이 굳은 시즌 모드에 몬스터 쪽으로 대응하면서, 적 편성을 스테이지별 프리셋 379행에서 역할표와 틀표의 조합으로 바꿨습니다.</p>
+      <ul class="scope">
+        <li>신규 일반 몬스터 <b>21종</b> · 정예 <b>5종</b> 추가</li>
+        <li>역할표 <b>39행</b> × 틀표 <b>38행</b></li>
+        <li><b>300</b>스테이지 · 5구간</li>
+      </ul>
       <div class="steps">
         <div class="step"><b>문제</b>
           <ul>
@@ -196,9 +266,20 @@
         <div class="step"><b>결과</b>
           <ul>
             <li>특정 조합 한 가지로만 풀리던 시즌을 여러 조합을 고민하는 구조로 바꾸는 방향을 잡았습니다.</li>
+            <li>스테이지별 프리셋 379행을 역할표 39행과 틀표 38행의 조합으로 대체했습니다.</li>
             <li>적 구성이 데이터 조합으로 관리되어 이후 시즌 풀 교체가 쉬워졌습니다.</li>
           </ul></div>
       </div>
+      <figure class="fig">
+        <figcaption>적 편성 구조 — 역할표 × 틀표</figcaption>
+        <div class="combo">
+          <div><b>적 역할표 39행</b><span>기본 18 · 지원 14 (돌진 2 · 은신 4 · 보호막 8) · 위협 7 (자폭 5 · 분열 2)</span></div>
+          <i>×</i>
+          <div><b>스테이지 틀표 38행</b><span>5구간 (20 · 40 · 50 · 55 · 135칸)</span></div>
+          <i>=</i>
+          <div><b>300스테이지 적 편성</b><span>주간 시드로 조합</span></div>
+        </div>
+      </figure>
     </article>
 
   </div>
@@ -208,6 +289,7 @@
 <section id="how"><div class="wrap">
   <h2><span class="no">03</span>일하는 방식 — AI 에이전트와 협업한 기획·데이터 작업</h2>
   <p>기획 판단은 제가 하고, 조회·계산·테이블 반영·문서화는 AI 코딩 에이전트와 나누어 수행했습니다. 한 건의 작업은 보통 다음 순서로 진행됩니다.</p>
+  <p class="tools">사용 도구: BigQuery(SQL) · 구글 시트 · Claude Code</p>
   <ol class="flow">
     <li><b>질문 정의</b><br>무엇을 알아야 결정할 수 있는지, 지표의 정의부터 정합니다.</li>
     <li><b>조회·계산</b><br>에이전트와 함께 쿼리와 계산 스크립트를 만들고, 결과를 교차 검증합니다.</li>
@@ -216,7 +298,7 @@
   </ol>
   <ul class="principles">
     <li><b>문서가 단일 출처</b> — 기획서·분석 리포트를 저장소에 함께 두어 개발·QA·에이전트가 같은 문서를 읽도록 했습니다.</li>
-    <li><b>반복 작업은 절차로</b> — 차팅, 주간 시즌 운영, 지표 점검 같은 반복 업무를 에이전트가 따라 할 수 있는 절차서로 만들었습니다.</li>
+    <li><b>반복 작업은 절차로</b> — 차팅, 주간 시즌 운영, 지표 점검 같은 반복 업무를 에이전트가 따라 할 수 있는 절차서로 만들었습니다(절차 문서 7개).</li>
     <li><b>시뮬레이션으로 검증</b> — 밸런스 값은 계산 모델이나 헤드리스 시뮬레이션으로 먼저 확인했습니다.</li>
     <li><b>인수인계</b> — 퇴사 전에 기획 원칙, 지난 결정의 이유, 업무 절차를 문서로 정리해 인계했습니다.</li>
   </ul>
