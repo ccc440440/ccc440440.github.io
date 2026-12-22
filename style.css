@@ -184,6 +184,16 @@ h3{font-size:22px;font-weight:800;line-height:1.4;letter-spacing:-.01em;margin:0
 .viz .ticks span{position:absolute;top:3px;transform:translateX(-50%);font-variant-numeric:tabular-nums;white-space:nowrap}
 .viz .ticks span:first-child{transform:none}
 .viz .ticks span:last-child{transform:translateX(-100%)}
+.viz svg{display:block;width:100%;max-width:400px;height:auto;overflow:visible}
+.viz svg .g{stroke:var(--v-grid);stroke-width:1}
+.viz svg .t{font-size:10px;fill:var(--v-ink2);font-variant-numeric:tabular-nums}
+.viz svg .x{font-size:11px;fill:var(--ink);font-weight:600}
+.viz svg .e{font-size:11px;fill:var(--ink)}
+.viz svg .e .n{font-weight:600}
+.viz svg .p{font-size:11px;fill:var(--ink);font-weight:600}
+.viz svg .hit{fill:transparent;outline:none}
+.viz svg .hit:focus-visible{stroke:var(--ink);stroke-width:2}
+.kpis.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 .tv{margin-top:8px;font-size:13px}
 .tv summary{cursor:pointer;color:var(--muted);width:max-content}
 .tv .tablewrap{margin-top:8px}
